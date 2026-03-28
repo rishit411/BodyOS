@@ -1,4 +1,5 @@
 # BodyOS — AI Nutrition Intelligence for Zomato & Swiggy
+Vercel - https://body-os-ashy.vercel.app/
 
 > **The layer Zomato and Swiggy will never build.**  
 > Zomato optimises for the order. BodyOS optimises for how you feel the morning after.
